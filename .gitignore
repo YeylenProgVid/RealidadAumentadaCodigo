@@ -1,0 +1,93 @@
+# ===================================
+#   GITIGNORE PARA UNITY 3D PROJECT
+# ===================================
+
+# Archivos y carpetas temporales
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+Recordings/
+
+# Cache de compilación
+[Bb]uild/
+[Bb]uilds/
+[Bb]in/
+[Aa]ssets/AssetStoreTools*
+
+# Archivos generados automáticamente por Unity
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+
+# Configuración de Visual Studio / Rider
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+
+# Archivos de cache y localización
+*.stackdump
+*.log
+*.lock
+*.meta~
+*.orig
+
+# Cache de Lightmaps y GI
+[Ll]ightmapSnapshot
+[Ll]ibrary/ShaderCache/
+Assets/StreamingAssets/aa.meta
+
+# Configuración local de Unity Collaborate / PlasticSCM
+.collab/
+PlasticSCM/
+
+# Cache de paquetes
+[Pp]ackages/com.unity.package-manager/
+
+# Configuración de sistema operativo
+.DS_Store
+Thumbs.db
+
+# Cache de Addressables
+[Aa]ssets/[Aa]ddressableAssetsData/*/*.bin*
+
+# Compilaciones y ejecutables exportados
+*.apk
+*.aab
+*.xcodeproj
+*.xcworkspace
+*.xcuserstate
+*.xcuserdatad
+*.app
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Archivos de Unity Cloud Build
+[Cc]loud/[Bb]uilds/
+
+# Datos de perfiles de Unity
+*.profiler
+
+# Carpeta de cache del sistema
+sysinfo.txt
