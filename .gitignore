@@ -91,3 +91,11 @@ Thumbs.db
 
 # Carpeta de cache del sistema
 sysinfo.txt
+
+# --- Bloquear paquetes pesados en Packages (como Vuforia) ---
+# Ignora cualquier .tgz dentro de Packages (p. ej., com.ptc.vuforia.engine-*.tgz)
+[ Pp ]ackages/**/*.tgz
+Packages/**/*.tgz
+
+# Ignora específicamente el paquete de Vuforia indicado en el error
+Packages/com.ptc.vuforia.engine-11.3.4.tgz
